@@ -1,0 +1,45 @@
+{
+  "desc": "0.0.1",
+  "plugins": [
+    {
+      "name": "歌词千寻",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/geciqianxun/index.js",
+    },
+    {
+      "name": "Youtube",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/youtube/index.js",
+    },
+    {
+      "name": "哔哩Cookie",
+      "url": "https://gitee.com/nainoz_naa/music/raw/master/bilicookie.js",
+    },
+    {
+      "name": "QQ-VIP",
+      "url": "https://gitee.com/csdjrw/music-free-plugin/raw/master/qq.vip.js",
+    },
+    {
+      "name": "汽水-VIP",
+      "url": "https://gitee.com/janyun/music-free-plugin/raw/master/qishui.vip.js",
+    },
+    {
+      "name": "网易bimiao",
+      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E7%BD%91%E6%98%93bimiao.js",
+    },
+    {
+      "name": "酷狗Thomas",
+      "url": "https://raw.githubusercontent.com/ThomasBy2025/musicfree/refs/heads/main/plugins/kw.js",
+    },
+    {
+      "name": "喜马拉雅_竹侣",
+      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85_%E7%AB%B9%E4%BE%A3.js",
+    },
+    {
+      "name": "元力酷狗",
+      "url": "https://13413.kstore.vip/yuanli/kg.js",
+    },
+    {
+      "name": "闻音酷我",
+      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E9%97%BB%E9%9F%B3%E9%85%B7%E6%88%91.js",
+    }
+  ]
+}
