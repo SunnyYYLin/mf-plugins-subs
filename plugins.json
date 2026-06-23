@@ -32,18 +32,33 @@
       "version":"0.0.1"
     },
     {
-      "name": "酷狗Thomas",
-      "url": "https://raw.githubusercontent.com/ThomasBy2025/musicfree/refs/heads/main/plugins/kw.js",
-      "version":"0.0.1"
-    },
-    {
       "name": "喜马拉雅_竹侣",
       "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85_%E7%AB%B9%E4%BE%A3.js",
       "version":"0.0.1"
     },
     {
+      "name": "元力网易",
+      "url": "https://13413.kstore.vip/yuanli/wy.js",
+      "version":"0.0.1"
+    },
+    {
+      "name": "元力QQ",
+      "url": "https://13413.kstore.vip/yuanli/qq.js",
+      "version":"0.0.1"
+    },
+    {
       "name": "元力酷狗",
       "url": "https://13413.kstore.vip/yuanli/kg.js",
+      "version":"0.0.1"
+    },
+    {
+      "name": "元力酷我",
+      "url": "https://13413.kstore.vip/yuanli/kw.js",
+      "version":"0.0.1"
+    },
+    {
+      "name": "汽水音乐",
+      "url": "https://musicfree-plugins.netlify.app/plugins/qishui.js",
       "version":"0.0.1"
     },
     {
