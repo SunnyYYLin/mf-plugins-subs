@@ -1,5 +1,5 @@
 {
-  "desc": "0.0.1",
+  "desc": "0.0.2",
   "plugins": [
     {
       "name": "歌词千寻",
@@ -12,8 +12,8 @@
       "version":"0.0.1"
     },
     {
-      "name": "哔哩Cookie",
-      "url": "https://gitee.com/nainoz_naa/music/raw/master/bilicookie.js",
+      "name": "哔哩哔哩",
+      "url": "https://gitee.com/sinmite/source/raw/master/musicfree/bilibili.js",
       "version":"0.0.1"
     },
     {
@@ -27,13 +27,13 @@
       "version":"0.0.1"
     },
     {
-      "name": "网易bimiao",
-      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E7%BD%91%E6%98%93bimiao.js",
+      "name": "溯音网易",
+      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E6%BA%AF%E9%9F%B3%E7%BD%91%E6%98%93.js",
       "version":"0.0.1"
     },
     {
-      "name": "喜马拉雅_竹侣",
-      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85_%E7%AB%B9%E4%BE%A3.js",
+      "name": "喜马拉雅_笭鬼鬼",
+      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85_%E7%AC%AD%E9%AC%BC%E9%AC%BC.js",
       "version":"0.0.1"
     },
     {
@@ -57,8 +57,8 @@
       "version":"0.0.1"
     },
     {
-      "name": "汽水音乐",
-      "url": "https://musicfree-plugins.netlify.app/plugins/qishui.js",
+      "name": "酷狗_念心",
+      "url": "https://raw.gitcode.com/Crystim/mfp/raw/main/%E9%85%B7%E7%8B%97_%E5%BF%B5%E5%BF%83.js",
       "version":"0.0.1"
     },
     {
